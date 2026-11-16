@@ -40,13 +40,13 @@
   <Project Path="OpenGL_CodingTest/OpenGL_CodingTest.vcxproj" Id="29af0358-5943-46fd-aa89-d88b2fc15108">
     <Platform Project="x64" />
   </Project>
-  <Project Path="homework22/homework22.vcxproj">
+  <Project Path="homework22/homework22.vcxproj" Id="25e4c962-5cc2-4f1b-8a80-92126000ab22">
     <Platform Project="x64" />
   </Project>
-  <Project Path="homework23/homework23.vcxproj">
+  <Project Path="homework23/homework23.vcxproj" Id="25e4c963-5cc2-4f1b-8a80-92126000ab23">
     <Platform Project="x64" />
   </Project>
-  <Project Path="homework24/homework24.vcxproj">
+  <Project Path="homework24/homework24.vcxproj" Id="25e4c964-5cc2-4f1b-8a80-92126000ab24">
     <Platform Project="x64" />
   </Project>
 </Solution>
