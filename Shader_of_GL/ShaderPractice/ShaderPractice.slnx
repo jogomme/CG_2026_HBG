@@ -49,4 +49,13 @@
   <Project Path="homework24/homework24.vcxproj" Id="25e4c964-5cc2-4f1b-8a80-92126000ab24">
     <Platform Project="x64" />
   </Project>
+  <Project Path="homework26/homework26.vcxproj" Id="e598f58b-78e4-450d-b283-1440092b063f">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="homework27/homework27.vcxproj" Id="c5a72fde-4711-4823-8359-2057704c02b6">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="homework28/homework28.vcxproj" Id="f10bbc5c-7e3a-4456-9d91-23ed783b658a">
+    <Platform Project="x64" />
+  </Project>
 </Solution>

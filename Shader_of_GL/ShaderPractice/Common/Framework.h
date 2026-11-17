@@ -54,6 +54,9 @@ struct Scene
     void (*update)(const Frame&, float seconds) = nullptr;
     void (*draw)(const Frame&) = nullptr;
     void (*shutdown)(const Frame&) = nullptr;
+    // 생략하면 기존 위치/색 셰이더를 쓴다. 사용자 셰이더도 기본 uniform 이름을 유지한다.
+    const char* vertexSource = nullptr;
+    const char* fragmentSource = nullptr;
 };
 
 /*
@@ -171,7 +174,9 @@ inline int Run(const char* title, Scene scene)
             out vec4 FragColor;
             void main() { FragColor = vec4(ourColor * objectColor, 1.0); }
         )glsl";
-        common::Shader shader(common::shader_sources::positionColorVertex, fragment);
+        common::Shader shader(
+            scene.vertexSource ? scene.vertexSource : common::shader_sources::positionColorVertex,
+            scene.fragmentSource ? scene.fragmentSource : fragment);
         if (shader.valid())
         {
             shader.use();
