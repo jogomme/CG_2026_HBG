@@ -1304,3 +1304,26 @@ glDisable(GL_CULL_FACE);
 ### 충돌 — 21번 공, 23번 로봇
 
 21번의 `Reflect`는 공 중심이 반지름을 고려한 방의 경계를 넘으면 초과 거리와 속도 방향을 반사한다. 23번의 `Overlaps`는 xz 평면에서 로봇과 장애물의 겹침을, `SupportHeight`는 발 아래의 지지 높이를 계산한다. 모두 해당 과제의 상태와 좌표에 맞춘 함수다. 범용 공통 충돌 함수로 등록하지 않았다.
+
+
+## 실습 30~31 — 면별 텍스처·배경·반투명
+
+### `textured::Run(title, withBackdrop)`
+
+- **기능** — 육면체와 사각뿔의 면마다 문자 이미지가 붙은 예제를 실행합니다.
+- **사용 상황** — 면별 텍스처를 입힐 때는 `false`를, 하늘 배경과 반투명까지 쓸 때는 `true`를 전달합니다.
+- **매개변수** — `title`은 창 제목, `withBackdrop`은 배경과 반투명 기능을 쓸지 정하는 값입니다.
+- **반환값** — 정상 종료는 `0`, 창·셰이더·텍스처 준비 실패는 `-1`입니다.
+- **주의사항** — 배경을 먼저 그립니다. 볼록한 반투명 도형은 뒤쪽 면을 먼저 그려 앞쪽 면과 배경이 자연스럽게 섞이게 합니다.
+- **관련 실습 및 헤더** — 30·31번, `Common/TexturedScene.h`. 창과 입력 처리는 `framework::Run`을 사용합니다.
+
+```cpp
+#include "Common/TexturedScene.h"
+
+int main()
+{
+    return textured::Run("Texture practice", true);
+}
+```
+
+면 이미지는 `MakeFaceImage`에서, 하늘 배경은 `MakeSkyImage`에서 만듭니다. 조작을 바꾸려면 `Update`를, 배경과 도형을 그리는 순서를 바꾸려면 `Draw`를 확인합니다.

@@ -58,4 +58,16 @@
   <Project Path="homework28/homework28.vcxproj" Id="f10bbc5c-7e3a-4456-9d91-23ed783b658a">
     <Platform Project="x64" />
   </Project>
+  <Project Path="homework12/homework12.vcxproj">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="homework29/homework29.vcxproj">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="homework30/homework30.vcxproj">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="homework31/homework31.vcxproj">
+    <Platform Project="x64" />
+  </Project>
 </Solution>
